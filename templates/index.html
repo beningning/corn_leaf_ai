@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Corn Leaf Detection</title>
+</head>
+<body>
+    <h1>Corn Leaf Detection</h1>
+
+    <video id="webcam" autoplay width="400"></video>
+    <canvas id="canvas" style="display:none;"></canvas>
+
+    <div id="predictions">
+        <p>Common Rust: <span id="class0">0%</span></p>
+        <p>Gray Leaf Spot: <span id="class1">0%</span></p>
+        <p>Healthy: <span id="class2">0%</span></p>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
